@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="ceb">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Secret Confession 💌</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Trebuchet MS', sans-serif;
+
+    background: linear-gradient(
+        45deg,
+        red, orange, yellow,
+        lime, cyan, blue, violet
+    );
+
+    background-size: 400% 400%;
+    animation: rainbow 8s ease infinite;
+    overflow-x: hidden;
+}
+
+@keyframes rainbow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.letter {
+    width: 100%;
+    max-width: 460px;
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 25px;
+
+    background: rgba(255,255,255,0.95);
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+h1 {
+    background: linear-gradient(
+        90deg, red, orange, green, blue, violet
+    );
+
+    background-size: 300%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    animation: rainbow 4s linear infinite;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #ff3399;
+    margin: 15px 0;
+}
+
+h3 {
+    color: #8e44ad;
+    margin: 20px 0;
+}
+
+button {
+    border: none;
+    padding: 15px 22px;
+    border-radius: 30px;
+
+    background: linear-gradient(
+        90deg, #ff3399, #8e44ad
+    );
+
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(255,51,153,0.4);
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(142,68,173,0.5);
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#surprise img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 20px;
+    margin: 15px auto;
+
+    border: 6px solid transparent;
+
+    background:
+        linear-gradient(white, white) padding-box,
+        linear-gradient(
+            45deg, red, orange, yellow,
+            green, blue, violet
+        ) border-box;
+}
+
+.footer {
+    color: #999;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 25px;
+    animation: hearts 6s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes hearts {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="letter">
+
+    <h1>💌 MY SECRET CONFESSION 💌</h1>
+
+    <p>Hala, ikaw diha! Ayaw sa pag-scroll. 😭</p>
+
+    <p>
+        Kabalo ka? Dugay na kaayo ko gusto
+        mosulti nimo ani. Daghan na kaayog
+        gabii nga naghunahuna ko kung unsaon
+        nako pag-confess nimo.
+    </p>
+
+    <p>
+        Sa tinuod lang, lahi ra gyud ka.
+        Kada makita tika, murag mohunong
+        akong kalibutan.
+    </p>
+
+    <p>
+        Kada dili tika makita, mangita gyud
+        ko nimo. Murag naay kulang sa akong adlaw.
+    </p>
+
+    <p>
+        Dili na nako kaya nga itago pa ni.
+        Gusto na gyud nako isulti ang
+        akong dugay nang gitago...
+    </p>
+
+    <h2>NAHIGUGMA NA GYUD KO! 🥺❤️</h2>
+
+    <p>
+        Ikaw gyud akong pilion bisan
+        unsa pa ang mahitabo!
+    </p>
+
+    <h3>Ready naka sa akong tubag? 😭</h3>
+
+    <button onclick="reveal()">
+        CLICK HERE MY LOVE ❤️
+    </button>
+
+    <div id="surprise">
+
+        <h1>AKONG GUGMA!!! 😭💗</h1>
+
+        <p>
+            Pero naa koy gamay nga problema...
+        </p>
+
+        <p>
+            Dili ikaw akong gihigugma...
+            Kay naa nay lain nga nag-una sa imong lugar.
+        </p>
+
+        <h2>SIYA ANG AKONG FOREVER! 💍</h2>
+
+        <!-- PUT YOUR BASE64 IMAGE LINK BELOW -->
+        <img
+        src="PASTE_YOUR_BASE64_IMAGE_HERE"
+        alt="Akong tinuod nga gugma">
+
+        <h1>HAHAHAHAHAHA! 💀</h1>
+
+        <h2>MONKEY FOREVER! 🦍❤️</h2>
+
+        <p>
+            AYAW PAG HILAK OY! HAHAHA!
+        </p>
+
+        <p>
+            Wala koy feelings para nimo...
+            NAA KOY FEELINGS PARA SA UNGGOY! 😭
+        </p>
+
+        <p>
+            Salamat sa imong panahon.
+            Amping pirmi, lablab!
+        </p>
+
+        <h2>NA-PRANK KA! 🤣🌈</h2>
+
+        <button onclick="location.reload()">
+            BASA PAG-USAB HAHAHA 😂
+        </button>
+
+    </div>
+
+    <div class="footer">
+        Made with love, chaos and stupidity. 💗
+    </div>
+
+</div>
+
+<script>
+
+// Show confession surprise
+function reveal() {
+    document.getElementById("surprise").style.display = "block";
+
+    document.querySelector("button").style.display = "none";
+
+    window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth"
+    });
+}
+
+// Floating hearts
+const emojis = ["❤️", "💗", "💕", "💖", "🌈"];
+
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration =
+        (Math.random() * 3 + 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 7000);
+}
+
+setInterval(createHeart, 500);
+
+</script>
+
+</body>
+</html>
